@@ -106,7 +106,7 @@ CurrentWeather is an independent project. NOAA, the National Weather Service and
 ## How the site works
 
 - **Forecasts arrive with the page.** The site is built with React and React Router server rendering, so the first response already contains the weather.
-- **The browser keeps it current.** It adds station observations, then checks for new weather, alerts and observations about every ten minutes while the page is open.
+- **The browser keeps it current.** Forecasts and station observations normally refresh every ten minutes. For supported U.S. locations, the dashboard checks for National Weather Service alerts every 30 seconds while the page is visible and online. Failed requests may delay subsequent checks.
 - **Radar is drawn from scan data.** The browser uses WebGL 2 to draw the scans, so you can select a point and inspect its value.
 - **Failures are shown.** If a provider is down, the site can keep a recent forecast and label it as the last one available. Missing values appear as unavailable, not as zero.
 
